@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.title">Resguardo — Occupational Health and Safety Management System</title>
+  <meta name="description" data-i18n-attr="content:meta.description"
+        content="Resguardo helps Peruvian companies report hazards from the field, close them with corrective actions and keep the evidence required by Law No. 29783.">
+  <meta name="keywords" data-i18n-attr="content:meta.keywords"
+        content="occupational health and safety, OHS, Law 29783, SUNAFIL, IPERC, PPE, safety committee, hazard reporting, Peru">
+  <meta name="author" content="SST Solutions">
+  <meta name="theme-color" content="#12304f">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Resguardo">
+  <meta property="og:title" data-i18n-attr="content:meta.title" content="Resguardo — Occupational Health and Safety Management System">
+  <meta property="og:description" data-i18n-attr="content:meta.description"
+        content="Resguardo helps Peruvian companies report hazards from the field, close them with corrective actions and keep the evidence required by Law No. 29783.">
+  <meta property="og:image" content="assets/img/og-image.svg">
+  <meta property="og:url" content="https://sst-peru.github.io/sst-landing/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_419">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+  <!-- 1. Barra de navegación -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Resguardo">
+        <svg class="brand-mark" viewBox="0 0 48 56" width="28" height="33" aria-hidden="true" focusable="false">
+          <path d="M24 2 4 10v18c0 12 8 21 20 26 12-5 20-14 20-26V10L24 2z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M15 27l6.5 6.5L33 22" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">Resguardo</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary" data-i18n-attr="aria-label:nav.label">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+            <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span data-i18n="nav.menu">Menu</span>
+        </button>
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#journey" data-i18n="nav.journey">How it works</a></li>
+          <li><a href="#problem" data-i18n="nav.problem">The problem</a></li>
+          <li><a href="#system" data-i18n="nav.system">The system</a></li>
+          <li><a href="#compliance" data-i18n="nav.compliance">Compliance</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-toggle" type="button" data-lang-toggle lang="es-419" aria-label="Ver en español">Español</button>
+        <a class="button button-primary" data-app-path="/login" href="http://localhost:5173/login" data-i18n="nav.login">Sign in</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 2. Encabezado -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Law No. 29783 · Supreme Decree 005-2012-TR</p>
+        <h1 id="hero-title" data-i18n="hero.title">A hazard reported in seconds, closed with evidence.</h1>
+        <p class="lead" data-i18n="hero.lead">Resguardo is the occupational health and safety management system for Peruvian companies: workers report from their phone, even without signal, and the safety team assigns, closes and documents every finding until it is ready for a SUNAFIL inspection.</p>
+        <div class="cta-row">
+          <a class="button button-primary button-large" data-app-path="/registro/empresa" href="http://localhost:5173/registro/empresa" data-i18n="hero.ctaPrimary">Register my company</a>
+          <a class="button button-secondary button-large" href="#journey" data-i18n="hero.ctaSecondary">See how it works</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Recorrido del hallazgo -->
+    <section class="section" id="journey" aria-labelledby="journey-title">
+      <div class="container">
+        <h2 id="journey-title" data-i18n="journey.title">The life of a finding</h2>
+        <p class="section-lead" data-i18n="journey.lead">Resguardo is not a set of screens: it is one process, from the moment someone sees a hazard to the moment the company can prove it was corrected.</p>
+        <div class="journey-steps">
+        <ol class="steps">
+          <li class="step">
+            <h3 data-i18n="journey.s1.title">Detected</h3>
+            <p data-i18n="journey.s1.text">A worker sees an unsafe act or condition in the field.</p>
+          </li>
+          <li class="step">
+            <h3 data-i18n="journey.s2.title">Reported</h3>
+            <p data-i18n="journey.s2.text">In three steps from the phone, with a photo. Without signal, the report waits on the device and is sent when the connection returns.</p>
+          </li>
+          <li class="step">
+            <h3 data-i18n="journey.s3.title">Assigned</h3>
+            <p data-i18n="journey.s3.text">The safety supervisor receives it, sets the severity and assigns who will fix it.</p>
+          </li>
+          <li class="step">
+            <h3 data-i18n="journey.s4.title">Closed</h3>
+            <p data-i18n="journey.s4.text">It can only be closed by describing the corrective action that was applied, and the reporter is notified.</p>
+          </li>
+          <li class="step">
+            <h3 data-i18n="journey.s5.title">Documented</h3>
+            <p data-i18n="journey.s5.text">Every step stays in the finding's log, with who did what and when, ready to export as evidence.</p>
+          </li>
+        </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. El problema -->
+    <section class="section section-muted" id="problem" aria-labelledby="problem-title">
+      <div class="container">
+        <h2 id="problem-title" data-i18n="problem.title">What happens today</h2>
+        <div class="grid grid-3">
+          <article class="card">
+            <h3 data-i18n="problem.p1.title">The report never arrives</h3>
+            <p data-i18n="problem.p1.text">A ten-field paper form is free for someone sitting at a desk and expensive for someone on a scaffold. The warning stays verbal, and verbal warnings are forgotten.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="problem.p2.title">The hazard is still there</h3>
+            <p data-i18n="problem.p2.text">Without an owner and a deadline, nobody knows whether the hazard was corrected. Meanwhile, people keep working next to it.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="problem.p3.title">There is no way to prove it</h3>
+            <p data-i18n="problem.p3.text">When the inspector arrives, the evidence is scattered across notebooks, spreadsheets and chat messages that no one can put together in time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. El sistema -->
+    <section class="section" id="system" aria-labelledby="system-title">
+      <div class="container">
+        <h2 id="system-title" data-i18n="system.title">What Resguardo does</h2>
+        <p class="section-lead" data-i18n="system.lead">Everything described here is already built and working in the web panel and the Android app.</p>
+        <div class="grid grid-3">
+          <article class="card card-accent">
+            <h3 data-i18n="system.f1.title">Field reporting</h3>
+            <p data-i18n="system.f1.text">Three-step report with photo, optional location and the real date of the event. Works without signal and never duplicates a report when it syncs.</p>
+          </article>
+          <article class="card card-accent">
+            <h3 data-i18n="system.f2.title">Finding management</h3>
+            <p data-i18n="system.f2.text">Inbox with filters, owner assignment, closing with corrective action and a complete log. Management actions are reserved for authorized roles.</p>
+          </article>
+          <article class="card card-accent">
+            <h3 data-i18n="system.f3.title">IPERC matrix</h3>
+            <p data-i18n="system.f3.text">Hazard and risk assessment with versions, so the history is kept and every entry can be traced back to the finding that originated it.</p>
+          </article>
+          <article class="card card-accent">
+            <h3 data-i18n="system.f4.title">PPE and inspections</h3>
+            <p data-i18n="system.f4.text">Personal protective equipment deliveries with the worker's acknowledgment, and scheduled inspections with checklists and alerts when they are overdue.</p>
+          </article>
+          <article class="card card-accent">
+            <h3 data-i18n="system.f5.title">Safety committee</h3>
+            <p data-i18n="system.f5.text">Members and parity, minutes with quorum control, agreements with owner and deadline, and the election of worker representatives.</p>
+          </article>
+          <article class="card card-accent">
+            <h3 data-i18n="system.f6.title">Mandatory records</h3>
+            <p data-i18n="system.f6.text">Accidents and dangerous incidents, occupational diseases, training and drills, agent monitoring, contractors and high-risk work permits.</p>
+          </article>
+          <article class="card card-accent">
+            <h3 data-i18n="system.f7.title">Indicators</h3>
+            <p data-i18n="system.f7.text">Mean time to close findings (MTTR), inspection compliance and open findings, with period comparison and a PDF export of the dashboard.</p>
+          </article>
+          <article class="card card-accent">
+            <h3 data-i18n="system.f8.title">Exportable evidence</h3>
+            <p data-i18n="system.f8.text">Each mandatory record exports to Excel, and every export is logged with who made it and when.</p>
+          </article>
+          <article class="card card-accent">
+            <h3 data-i18n="system.f9.title">Notifications and privacy</h3>
+            <p data-i18n="system.f9.text">Alerts for unassigned critical findings and agreements about to expire. Informed consent, optional anonymous reporting and encryption of personal data.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Cumplimiento -->
+    <section class="section section-muted" id="compliance" aria-labelledby="compliance-title">
+      <div class="container">
+        <h2 id="compliance-title" data-i18n="compliance.title">From the obligation to the record</h2>
+        <p class="section-lead" data-i18n="compliance.lead">A safety manager evaluates a system by its legal coverage. This is where each obligation is recorded in Resguardo.</p>
+        <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="compliance-caption">
+          <table class="compliance-table">
+            <caption id="compliance-caption" data-i18n="compliance.caption">Obligations of the OHS management system and where Resguardo records them</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="compliance.h1">Obligation</th>
+                <th scope="col" data-i18n="compliance.h2">Legal basis</th>
+                <th scope="col" data-i18n="compliance.h3">Where it is recorded</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" data-i18n="compliance.r1.a">Report unsafe acts and conditions</th>
+                <td data-i18n="compliance.r1.b">Law No. 29783, art. 79, item e)</td>
+                <td data-i18n="compliance.r1.c">Finding with photo, owner and log</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compliance.r2.a">Keep the mandatory records</th>
+                <td data-i18n="compliance.r2.b">Supreme Decree 005-2012-TR, art. 33</td>
+                <td data-i18n="compliance.r2.c">Accidents, incidents, diseases, inspections, monitoring, training and drills</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compliance.r3.a">Keep the risk assessment up to date</th>
+                <td data-i18n="compliance.r3.b">Law No. 29783, art. 57</td>
+                <td data-i18n="compliance.r3.c">IPERC matrix with versions</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compliance.r4.a">Provide personal protective equipment</th>
+                <td data-i18n="compliance.r4.b">Law No. 29783, art. 60</td>
+                <td data-i18n="compliance.r4.c">PPE deliveries with the worker's acknowledgment</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compliance.r5.a">Set up the safety committee (20 or more workers)</th>
+                <td data-i18n="compliance.r5.b">Law No. 29783, art. 29</td>
+                <td data-i18n="compliance.r5.c">Committee, minutes with quorum and agreements</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compliance.r6.a">Investigate work accidents</th>
+                <td data-i18n="compliance.r6.b">Law No. 29783, art. 58</td>
+                <td data-i18n="compliance.r6.c">Accident record with immediate, basic and management causes</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compliance.r7.a">Train workers at least four times a year</th>
+                <td data-i18n="compliance.r7.b">Law No. 29783, art. 35, item b)</td>
+                <td data-i18n="compliance.r7.c">Annual training program and attendance</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compliance.r8.a">Keep the system's documentation</th>
+                <td data-i18n="compliance.r8.b">Supreme Decree 005-2012-TR, art. 32</td>
+                <td data-i18n="compliance.r8.c">Policy, internal regulations and annual plan, with versions</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="compliance.r9.a">Protect workers' personal data</th>
+                <td data-i18n="compliance.r9.b">Law No. 29733</td>
+                <td data-i18n="compliance.r9.c">Informed consent, encryption and access audit log</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Planes -->
+    <section class="section" id="plans" aria-labelledby="plans-title">
+      <div class="container">
+        <h2 id="plans-title" data-i18n="plans.title">Plans</h2>
+        <p class="section-lead" data-i18n="plans.lead">The plan depends on the number of workers. Prices for the Standard and Corporate plans are quoted according to the support each company needs.</p>
+        <div class="grid grid-3">
+          <article class="card plan">
+            <h3 data-i18n="plans.basic.name">Basic</h3>
+            <p class="plan-range" data-i18n="plans.basic.range">Up to 19 workers</p>
+            <p class="plan-price" data-i18n="plans.basic.price">Free</p>
+            <p data-i18n="plans.basic.text">For companies with a safety supervisor, below the threshold that requires a committee.</p>
+          </article>
+          <article class="card plan">
+            <h3 data-i18n="plans.standard.name">Standard</h3>
+            <p class="plan-range" data-i18n="plans.standard.range">20 to 200 workers</p>
+            <p class="plan-price" data-i18n="plans.quote">Quoted</p>
+            <p data-i18n="plans.standard.text">Joint safety committee, contractors and occupational agent monitoring.</p>
+          </article>
+          <article class="card plan">
+            <h3 data-i18n="plans.corporate.name">Corporate</h3>
+            <p class="plan-range" data-i18n="plans.corporate.range">More than 200 workers</p>
+            <p class="plan-price" data-i18n="plans.quote">Quoted</p>
+            <p data-i18n="plans.corporate.text">Several sites, full data export and priority support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Videos: se muestran solo cuando sus enlaces están configurados en main.js -->
+    <section class="section section-muted" id="videos" aria-labelledby="videos-title" hidden>
+      <div class="container">
+        <h2 id="videos-title" data-i18n="videos.title">See Resguardo in action</h2>
+        <div class="grid grid-2">
+          <figure class="video" data-video="aboutProduct" hidden>
+            <div class="video-frame"></div>
+            <figcaption data-i18n="videos.product">About the product</figcaption>
+          </figure>
+          <figure class="video" data-video="aboutTeam" hidden>
+            <div class="video-frame"></div>
+            <figcaption data-i18n="videos.team">About the team</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Contacto -->
+    <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <h2 id="contact-title" data-i18n="contact.title">Start with your company</h2>
+        <p data-contact-text data-i18n="contact.textNoEmail">Register your company in a few minutes and invite your workers and your safety team.</p>
+        <div class="cta-row">
+          <a class="button button-inverse button-large" data-app-path="/registro/empresa" href="http://localhost:5173/registro/empresa" data-i18n="contact.register">Register my company</a>
+          <a class="button button-outline-inverse button-large" data-contact-email href="#contact" hidden data-i18n="contact.demo">Request a demonstration</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Pie -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Resguardo</p>
+        <p data-i18n="footer.legal">Occupational Health and Safety Management System under Law No. 29783 and its Regulations, Supreme Decree 005-2012-TR.</p>
+      </div>
+      <nav aria-label="Footer" data-i18n-attr="aria-label:footer.label">
+        <ul class="footer-links">
+          <li><a href="terms.html" data-i18n="footer.terms">Terms and conditions</a></li>
+          <li><a data-app-path="/login" href="http://localhost:5173/login" data-i18n="nav.login">Sign in</a></li>
+          <li><a href="https://github.com/sst-peru" rel="noopener" data-i18n="footer.github">GitHub</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copy">© <span data-year>2026</span> SST Solutions</p>
+    </div>
+  </footer>
+</body>
+</html>
