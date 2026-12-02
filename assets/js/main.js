@@ -183,9 +183,11 @@
     }
 
     // Las anclas se desplazan según la altura real de la barra, que crece si sus botones bajan
-    // a una segunda línea en pantallas angostas.
+    // a una segunda línea en pantallas angostas. Va en una variable propia: si se escribiera
+    // en --header-height, que es la altura mínima de la barra, cada medición la haría crecer
+    // un poco más y la barra no dejaría de agrandarse.
     var alto = new ResizeObserver(function () {
-      document.documentElement.style.setProperty("--header-height", header.offsetHeight + "px");
+      document.documentElement.style.setProperty("--anchor-offset", header.offsetHeight + "px");
     });
     alto.observe(header);
 
