@@ -786,3 +786,164 @@ a {
     border: 1px solid CanvasText;
   }
 }
+
+/* =========================================================================
+ * Más presencia del azul institucional.
+ * Mismos tokens de la guía (sin colores nuevos ni gradientes): azul marino para la barra,
+ * las bandas oscuras y los elementos de jerarquía, y azul tenue para los fondos claros.
+ * ========================================================================= */
+
+/* Barra superior en azul marino */
+.site-header {
+  background: var(--navy-900);
+  border-block-end: 1px solid var(--navy-700);
+}
+
+.brand {
+  color: var(--white);
+}
+
+.site-header.is-wide .site-menu a {
+  color: var(--blue-100);
+}
+
+.site-header.is-wide .site-menu a:hover {
+  background: var(--navy-700);
+  color: var(--white);
+}
+
+.menu-button {
+  background: transparent;
+  color: var(--white);
+  border-color: var(--navy-600);
+}
+
+.menu-button:hover {
+  background: var(--navy-700);
+}
+
+.lang-toggle {
+  color: var(--white);
+  border-color: var(--navy-600);
+}
+
+.lang-toggle:hover {
+  background: var(--navy-700);
+}
+
+.site-header .button-primary,
+.site-header .button-secondary {
+  background: var(--white);
+  color: var(--navy-800);
+  border-color: var(--white);
+}
+
+.site-header .button-primary:hover,
+.site-header .button-secondary:hover {
+  background: var(--blue-100);
+}
+
+/* El encabezado queda un tono más claro que la barra, para separarlos */
+.hero {
+  border-block-end: 4px solid var(--blue-500);
+}
+
+/* Fondos claros en azul tenue en lugar de gris */
+.section-muted {
+  background: var(--blue-050);
+  border-block: 1px solid var(--blue-100);
+}
+
+.section-lead {
+  color: var(--navy-700);
+}
+
+/* Banda oscura: «Lo que pasa hoy» */
+.section-dark {
+  background: var(--navy-900);
+}
+
+.section-dark h2 {
+  color: var(--white);
+}
+
+.section-dark .card {
+  background: var(--navy-800);
+  border-color: var(--navy-700);
+  border-block-start: 3px solid var(--blue-500);
+}
+
+.section-dark .card h3 {
+  color: var(--white);
+}
+
+.section-dark .card p {
+  color: var(--blue-100);
+}
+
+/* Tarjetas del sistema con encabezado azul */
+.card-accent {
+  border-block-start: 4px solid var(--navy-700);
+}
+
+.card-accent h3 {
+  color: var(--navy-700);
+}
+
+/* Números de los pasos en placas azules */
+.step {
+  background: var(--white);
+}
+
+.step::before {
+  display: grid;
+  place-items: center;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  background: var(--navy-700);
+  color: var(--white);
+  border-radius: var(--radius);
+  font-size: 1.15rem;
+}
+
+/* Cabecera de la tabla en azul */
+.compliance-table caption {
+  background: var(--navy-800);
+  color: var(--white);
+  border-block-end: 0;
+}
+
+.compliance-table thead th {
+  background: var(--navy-700);
+  color: var(--white);
+}
+
+.compliance-table tbody th {
+  color: var(--navy-800);
+}
+
+/* Plan destacado */
+.plan-featured {
+  background: var(--navy-800);
+  border-color: var(--navy-800);
+  border-block-start-color: var(--blue-500);
+}
+
+.plan-featured h3,
+.plan-featured .plan-range,
+.plan-featured .plan-price {
+  color: var(--white) !important;
+}
+
+.plan-featured p {
+  color: var(--blue-100);
+}
+
+/* Contacto en el azul de las acciones, para distinguirlo del pie */
+.section-contact {
+  background: var(--navy-700);
+}
+
+.section-contact p {
+  color: var(--white);
+}
