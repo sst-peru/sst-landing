@@ -133,8 +133,7 @@ window.RESGUARDO_I18N = {
 
     "footer.label": "Footer",
     "footer.legal": "Occupational Health and Safety Management System under Law No. 29783 and its Regulations, Supreme Decree 005-2012-TR.",
-    "footer.terms": "Terms and conditions",
-    "footer.github": "GitHub"
+    "footer.terms": "Terms and conditions"
   },
 
   es: {
@@ -266,7 +265,6 @@ window.RESGUARDO_I18N = {
 
     "footer.label": "Pie de página",
     "footer.legal": "Sistema de Gestión de Seguridad y Salud en el Trabajo conforme a la Ley N° 29783 y su Reglamento, el Decreto Supremo 005-2012-TR.",
-    "footer.terms": "Términos y condiciones",
-    "footer.github": "GitHub"
+    "footer.terms": "Términos y condiciones"
   }
 };
