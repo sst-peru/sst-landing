@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#12304f"/>
+  <g transform="translate(120 175) scale(3.6)" fill="none" stroke="#ffffff" stroke-linejoin="round">
+    <path d="M24 2 4 10v18c0 12 8 21 20 26 12-5 20-14 20-26V10L24 2z" stroke-width="3"/>
+    <path d="M15 27l6.5 6.5L33 22" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <text x="360" y="300" fill="#ffffff" font-family="Georgia, serif" font-size="88" font-weight="700" letter-spacing="4">RESGUARDO</text>
+  <text x="362" y="370" fill="#e7eff7" font-family="Segoe UI, Arial, sans-serif" font-size="32">Occupational Health and Safety Management System</text>
+  <text x="362" y="420" fill="#e7eff7" font-family="Segoe UI, Arial, sans-serif" font-size="28">Law No. 29783 · Peru</text>
+</svg>
