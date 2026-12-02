@@ -1,0 +1,9 @@
+# La landing se escribe en Windows pero el repositorio guarda LF.
+* text=auto eol=lf
+.githooks/* text eol=lf
+
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.ico  binary
