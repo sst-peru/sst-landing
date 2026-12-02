@@ -12,7 +12,7 @@
    */
   var CONFIG = {
     // URL de la aplicación web (sst-web). Se usa para «Ingresar» y «Registrar mi empresa».
-    appUrl: "http://localhost:5173",
+    appUrl: "https://thankful-meadow-065362d1e.3.azurestaticapps.net",
     // Correo para solicitar una demostración.
     contactEmail: "",
     // IDs de YouTube de los videos About-the-Product y About-the-Team.
