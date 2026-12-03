@@ -389,6 +389,17 @@ a {
   max-inline-size: 42rem;
 }
 
+.hero-note {
+  margin-block-start: 1rem;
+  font-size: 0.95rem;
+  color: var(--blue-100);
+}
+
+.hero-note a {
+  color: var(--white);
+  text-underline-offset: 0.2em;
+}
+
 .hero .button-secondary {
   background: transparent;
   color: var(--white);
