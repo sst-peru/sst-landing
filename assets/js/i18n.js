@@ -29,6 +29,8 @@ window.RESGUARDO_I18N = {
     "hero.lead": "Resguardo is the occupational health and safety management system for Peruvian companies: workers report from their phone, even without signal, and the safety team assigns, closes and documents every finding until it is ready for a SUNAFIL inspection.",
     "hero.ctaPrimary": "Register my company",
     "hero.ctaSecondary": "See how it works",
+    "hero.ctaAndroid": "Download the Android app",
+    "hero.androidNote": "Android 8.0 or later · APK 2.4 MB",
 
     "journey.title": "The life of a finding",
     "journey.lead": "Resguardo is not a set of screens: it is one process, from the moment someone sees a hazard to the moment the company can prove it was corrected.",
@@ -129,11 +131,13 @@ window.RESGUARDO_I18N = {
     "contact.textNoEmail": "Register your company in a few minutes and invite your workers and your safety team.",
     "contact.register": "Register my company",
     "contact.demo": "Request a demonstration",
+    "contact.android": "Download the Android app",
     "contact.subject": "Resguardo demonstration request",
 
     "footer.label": "Footer",
     "footer.legal": "Occupational Health and Safety Management System under Law No. 29783 and its Regulations, Supreme Decree 005-2012-TR.",
-    "footer.terms": "Terms and conditions"
+    "footer.terms": "Terms and conditions",
+    "footer.android": "Android app (APK)"
   },
 
   es: {
@@ -161,6 +165,8 @@ window.RESGUARDO_I18N = {
     "hero.lead": "Resguardo es el sistema de gestión de seguridad y salud en el trabajo para empresas peruanas: el trabajador reporta desde su celular, incluso sin señal, y el equipo de SST asigna, cierra y documenta cada hallazgo hasta dejarlo listo para una fiscalización de SUNAFIL.",
     "hero.ctaPrimary": "Registrar mi empresa",
     "hero.ctaSecondary": "Ver cómo funciona",
+    "hero.ctaAndroid": "Descargar la app Android",
+    "hero.androidNote": "Android 8.0 o superior · APK de 2,4 MB",
 
     "journey.title": "El recorrido de un hallazgo",
     "journey.lead": "Resguardo no es un conjunto de pantallas: es un solo proceso, desde que alguien ve un peligro hasta que la empresa puede demostrar que se corrigió.",
@@ -261,10 +267,12 @@ window.RESGUARDO_I18N = {
     "contact.textNoEmail": "Registra tu empresa en pocos minutos e invita a tus trabajadores y a tu equipo de SST.",
     "contact.register": "Registrar mi empresa",
     "contact.demo": "Solicitar una demostración",
+    "contact.android": "Descargar la app Android",
     "contact.subject": "Solicitud de demostración de Resguardo",
 
     "footer.label": "Pie de página",
     "footer.legal": "Sistema de Gestión de Seguridad y Salud en el Trabajo conforme a la Ley N° 29783 y su Reglamento, el Decreto Supremo 005-2012-TR.",
-    "footer.terms": "Términos y condiciones"
+    "footer.terms": "Términos y condiciones",
+    "footer.android": "App Android (APK)"
   }
 };
